@@ -1,4 +1,4 @@
-## Web.config の `<appSettings>` の設定値について
+### Web.config の `<appSettings>` の設定値について
 Azure Web App の「アプリケーション設定」
 
 - `app:RequireHttps`
